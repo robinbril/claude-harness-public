@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived and consolidated into [robinbril/claude-code-harness](https://github.com/robinbril/claude-code-harness) (v2.0.0).** Active development continues there under `guidelines/AGENTS.md, docs/philosophy.md, hooks/optional/ and tools/harness-guard/`.
+
 # claude-harness
 
 Skills, hooks, and MCP notes for agentic coding with Claude Code. These are the
